@@ -32,7 +32,7 @@ class CandidateAnswer(BaseModel):
 
     question_id: int
     answer: str
-    
+
 
 class InterviewSession(BaseModel):
     """Complete state for a candidate interview session."""
@@ -45,4 +45,3 @@ class InterviewSession(BaseModel):
     overall_score: float = 0.0
     recommendation: str = ""
     created_at: datetime = Field(default_factory=datetime.now)
-

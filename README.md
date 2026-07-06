@@ -1,41 +1,42 @@
 # Interview Agent
 
-Interview Agent is a Python CLI application built for the Rooman Technologies
-Junior AI Research Associate 24-Hour AI Agent Challenge.
+Submission for the Rooman Technologies Junior AI Research Associate 24-Hour AI
+Agent Challenge.
 
-The agent generates role-specific interview questions, accepts candidate
-answers, evaluates each answer using Google Gemini, provides per-question
-feedback, generates a final interview summary, and saves the completed
-interview transcript as JSON.
+Interview Agent is a Python CLI application that generates role-specific
+interview questions, accepts candidate answers, evaluates each answer using
+Google Gemini, provides per-question feedback, generates a final interview
+summary, and saves the completed interview transcript as JSON.
 
 ## Features
 
 - Generates exactly five role-specific interview questions.
-- Supports fresher and junior candidate interviews.
-- Evaluates each candidate answer using Google Gemini.
+- Supports fresher and junior-level interviews.
+- Evaluates candidate answers using Google Gemini.
 - Provides score, strengths, weaknesses, suggestions, and an ideal answer.
-- Generates a final interview summary with an overall score and recommendation.
+- Generates an overall interview score and recommendation.
 - Saves the completed interview session as a formatted JSON transcript.
-- Keeps configuration, prompts, models, evaluation, orchestration, and CLI code
-  separated.
+- Uses a modular structure for configuration, prompts, models, evaluation,
+  orchestration, and CLI code.
 
 ## Project Structure
 
 ```text
 interview-agent/
+|-- .env.example
+|-- .gitignore
+|-- README.md
 |-- agent.py
 |-- config.py
 |-- evaluator.py
 |-- main.py
 |-- prompts.py
-|-- README.md
 |-- requirements.txt
 |-- session.py
-|-- data/
-|-- output/
-|-- transcripts/
-`-- scripts/
-    `-- test_gemini.py
+|-- scripts/
+|   `-- test_gemini.py
+`-- transcripts/
+    `-- sample_interview.json
 ```
 
 ## Tech Stack
