@@ -27,6 +27,13 @@ class AnswerEvaluation(BaseModel):
     ideal_answer: str
 
 
+class CandidateAnswer(BaseModel):
+    """A candidate's response to a single interview question."""
+
+    question_id: int
+    answer: str
+    
+
 class InterviewSession(BaseModel):
     """Complete state for a candidate interview session."""
 
@@ -39,8 +46,3 @@ class InterviewSession(BaseModel):
     recommendation: str = ""
     created_at: datetime = Field(default_factory=datetime.now)
 
-class CandidateAnswer(BaseModel):
-    """A candidate's response to a single interview question."""
-
-    question_id: int
-    answer: str
